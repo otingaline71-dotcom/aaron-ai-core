@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+.build-venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+dist_installer/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets / user data (NEVER upload)
+credentials.json
+client_secret*.json
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+*.gguf
+*.part
+*.neurons.py
+user_config.json
+.master.key
+logs/
+*.log
+
+# Old Windows build artifacts (legacy/)
+legacy/*.exe
+legacy/*.bin
+legacy/*.dll
+legacy/*.lnk
+legacy/Aaron_AI_Launcher.*
+legacy/Aaron_AI_Setup.*
+legacy/aaron_native_core.dll
+
+# Native build output (source is tracked)
+aaron_ai/native/lib/*.so
+aaron_ai/native/lib/*.dll
+aaron_ai/native/lib/*.dylib
+aaron_native_core.so
+aaron_native_core.dll
+aaron_native_core.dylib
+native/build/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

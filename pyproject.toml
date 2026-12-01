@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aaron-ai"
+version = "6.1.0"
+description = "Aaron AI Core v6.1 — Free cross-platform multimodal desktop suite with the VortexCode free LLM pool and 50-neuron NeuralGraft"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+    { name = "Aaron AI Core Team" }
+]
+dependencies = [
+    "customtkinter>=5.2.2",
+    "Pillow>=10.3.0",
+    "requests>=2.31.0",
+    "cryptography>=41.0.0",
+    "python-docx>=1.1.2",
+    "openpyxl>=3.1.0",
+    "xlrd>=2.0.1",
+    "PyMuPDF>=1.24.0",
+    "reportlab>=4.2.0",
+]
+
+[project.optional-dependencies]
+local-llm = ["llama-cpp-python>=0.2.85"]
+build = ["pyinstaller>=6.10.0", "nuitka>=2.4.0"]
+dev = ["pytest>=7.0", "ruff>=0.5"]
+
+[project.scripts]
+aaron-ai = "aaron_ai.main:main"
+
+[project.gui-scripts]
+aaron-ai = "aaron_ai.main:main"
+
+[tool.poetry]
+name = "aaron-ai"
+version = "6.1.0"
+description = "Aaron AI Core v6.1 — Free cross-platform multimodal desktop suite with the VortexCode free LLM pool and 50-neuron NeuralGraft"
+authors = ["Aaron AI Core Team"]
+packages = [{ include = "aaron_ai" }]
+
+[tool.poetry.dependencies]
+python = ">=3.8"
+customtkinter = "^5.2.2"
+Pillow = "^10.3.0"
+requests = ">=2.31.0"
+cryptography = ">=41.0.0"
+python-docx = "^1.1.2"
+openpyxl = "^3.1.0"
+xlrd = "^2.0.1"
+PyMuPDF = "^1.24.0"
+reportlab = "^4.2.0"
+
+[tool.setuptools.packages.find]
+include = ["aaron_ai*"]
+
+[tool.setuptools.package-data]
+aaron_ai = ["assets/*"]
+"aaron_ai.native" = ["lib/*"]

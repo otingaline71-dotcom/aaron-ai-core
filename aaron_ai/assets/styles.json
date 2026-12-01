@@ -1,0 +1,21 @@
+{
+  "app_id": "AaronAI.Core.DesktopSuite.v6",
+  "default_theme": "aurora_midnight",
+  "window": {
+    "width": 1240,
+    "height": 780,
+    "min_width": 1020,
+    "min_height": 650,
+    "icon": "logo.ico"
+  },
+  "palettes": {
+    "aurora_midnight": {
+      "bg": "#0b0f19",
+      "surface": "#111827",
+      "panel": "#1e293b",
+      "border": "#334155",
+      "accent": "#10b981",
+      "text": "#f8fafc"
+    }
+  }
+}
